@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+langchain
+seaborn
+import pandas as pd
+import numpy as np 
+
+data = pd.read_csv("cancer_b.csv")
+
+info=data.info()
+describe=data.describe()
+total_count=data.count()
+print("Total Count:",total_count)
